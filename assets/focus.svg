@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="What I do — teach, build, explore">
+  <defs>
+    <linearGradient id="pbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1120"/><stop offset="0.5" stop-color="#0d1117"/><stop offset="1" stop-color="#111a2e"/>
+    </linearGradient>
+    <linearGradient id="pblue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#58a6ff"/><stop offset="1" stop-color="#3178c6"/>
+    </linearGradient>
+    <linearGradient id="ppurple" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a371f7"/><stop offset="1" stop-color="#6e40c9"/>
+    </linearGradient>
+    <linearGradient id="pgreen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3fb950"/><stop offset="1" stop-color="#238636"/>
+    </linearGradient>
+    <radialGradient id="pglow1" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#58a6ff" stop-opacity="0.16"/><stop offset="1" stop-color="#58a6ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pglow2" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#a371f7" stop-opacity="0.16"/><stop offset="1" stop-color="#a371f7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pglow3" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#3fb950" stop-opacity="0.14"/><stop offset="1" stop-color="#3fb950" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="320" rx="22" fill="url(#pbg)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="21.5" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+  <circle cx="200" cy="10" r="230" fill="url(#pglow1)"/>
+  <circle cx="600" cy="10" r="230" fill="url(#pglow2)"/>
+  <circle cx="1000" cy="10" r="230" fill="url(#pglow3)"/>
+
+  <line x1="400" y1="56" x2="400" y2="262" stroke="#ffffff" stroke-opacity="0.07"/>
+  <line x1="800" y1="56" x2="800" y2="262" stroke="#ffffff" stroke-opacity="0.07"/>
+
+  <!-- TEACH -->
+  <g>
+    <rect x="168" y="44" width="64" height="64" rx="18" fill="url(#pblue)" fill-opacity="0.14" stroke="url(#pblue)" stroke-opacity="0.55"/>
+    <g transform="translate(187,66) scale(1.3)" stroke="#79c0ff" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M10 0L20 4.5L10 9L0 4.5Z"/>
+      <path d="M4 6.5V12c0 2 2.7 3.6 6 3.6s6-1.6 6-3.6V6.5"/>
+      <path d="M20 4.5v6"/>
+    </g>
+    <text x="200" y="152" text-anchor="middle" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="24" font-weight="700" fill="#f0f6fc">Teach</text>
+    <text x="200" y="178" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="12" letter-spacing="3" fill="#58a6ff">TRAINER</text>
+    <text x="200" y="220" text-anchor="middle" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="16" fill="#9aa4b2">Programming, web &amp; core CS —</text>
+    <text x="200" y="244" text-anchor="middle" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="16" fill="#9aa4b2">explained the way it finally clicks.</text>
+  </g>
+
+  <!-- BUILD -->
+  <g>
+    <rect x="568" y="44" width="64" height="64" rx="18" fill="url(#ppurple)" fill-opacity="0.14" stroke="url(#ppurple)" stroke-opacity="0.55"/>
+    <g transform="translate(587,66) scale(1.3)" stroke="#c9a6ff" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M8 2L1 10l7 8M12 2l7 8-7 8"/>
+    </g>
+    <text x="600" y="152" text-anchor="middle" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="24" font-weight="700" fill="#f0f6fc">Build</text>
+    <text x="600" y="178" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="12" letter-spacing="3" fill="#a371f7">DEVELOPER</text>
+    <text x="600" y="220" text-anchor="middle" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="16" fill="#9aa4b2">Java + Spring Boot backends and</text>
+    <text x="600" y="244" text-anchor="middle" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="16" fill="#9aa4b2">tools that work inside classrooms.</text>
+  </g>
+
+  <!-- EXPLORE -->
+  <g>
+    <rect x="968" y="44" width="64" height="64" rx="18" fill="url(#pgreen)" fill-opacity="0.14" stroke="url(#pgreen)" stroke-opacity="0.55"/>
+    <g transform="translate(987,66) scale(1.3)" stroke="#7ee787" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="10" cy="10" r="8.5"/>
+      <path d="M13.2 6.8l-2 4.4-4.4 2 2-4.4z"/>
+    </g>
+    <text x="1000" y="152" text-anchor="middle" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="24" font-weight="700" fill="#f0f6fc">Explore</text>
+    <text x="1000" y="178" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="12" letter-spacing="3" fill="#3fb950">LEARNER</text>
+    <text x="1000" y="220" text-anchor="middle" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="16" fill="#9aa4b2">DevOps, AI-assisted development</text>
+    <text x="1000" y="244" text-anchor="middle" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="16" fill="#9aa4b2">and clean, boring architecture.</text>
+  </g>
+
+  <text x="600" y="292" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="11.5" letter-spacing="2.5" fill="#6e7681">OPEN TO COLLABORATION · JAVA · SPRING BOOT · WEB</text>
+</svg>

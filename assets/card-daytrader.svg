@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="200" viewBox="0 0 560 200" role="img" aria-label="day-trader-desk project card">
+  <defs>
+    <linearGradient id="c4bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1424"/><stop offset="1" stop-color="#0b111d"/>
+    </linearGradient>
+    <linearGradient id="c4line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a371f7"/><stop offset="1" stop-color="#58a6ff" stop-opacity="0.2"/>
+    </linearGradient>
+    <linearGradient id="c4icon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a371f7"/><stop offset="1" stop-color="#f778ba"/>
+    </linearGradient>
+    <radialGradient id="c4glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#a371f7" stop-opacity="0.30"/><stop offset="1" stop-color="#a371f7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="560" height="200" rx="18" fill="url(#c4bg)"/>
+  <rect x="0.75" y="0.75" width="558.5" height="198.5" rx="17.5" fill="none" stroke="#ffffff" stroke-opacity="0.09"/>
+  <rect width="560" height="3" rx="1.5" fill="url(#c4line)"/>
+  <circle cx="520" cy="30" r="140" fill="url(#c4glow)"/>
+
+  <g transform="translate(28,28)">
+    <rect width="52" height="52" rx="14" fill="url(#c4icon)" fill-opacity="0.16" stroke="url(#c4icon)" stroke-opacity="0.6"/>
+    <g stroke="#c9a6ff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M15 34l7-8 5 5 10-12"/>
+      <path d="M31 19h6v6"/>
+    </g>
+  </g>
+
+  <text x="96" y="48" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="23" font-weight="700" fill="#f0f6fc">day-trader-desk</text>
+  <text x="96" y="69" font-family="'JetBrains Mono',Consolas,monospace" font-size="11.5" letter-spacing="1.5" fill="#a371f7">PYTHON · QUANT RESEARCH</text>
+
+  <text x="28" y="118" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="15" fill="#9aa4b2">Local research desk: scans, news, trade plans,</text>
+  <text x="28" y="139" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="15" fill="#9aa4b2">Monte Carlo odds and position sizing.</text>
+
+  <g font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="11" font-weight="600">
+    <rect x="28" y="158" width="76" height="24" rx="12" fill="#a371f7" fill-opacity="0.14" stroke="#a371f7" stroke-opacity="0.35"/>
+    <text x="66" y="174" text-anchor="middle" fill="#c9a6ff">Monte Carlo</text>
+    <rect x="112" y="158" width="72" height="24" rx="12" fill="#58a6ff" fill-opacity="0.12" stroke="#58a6ff" stroke-opacity="0.3"/>
+    <text x="148" y="174" text-anchor="middle" fill="#79c0ff">Risk desk</text>
+    <rect x="192" y="158" width="74" height="24" rx="12" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.12"/>
+    <text x="229" y="174" text-anchor="middle" fill="#8b949e">Local only</text>
+  </g>
+  <text x="532" y="174" text-anchor="end" font-family="'JetBrains Mono',Consolas,monospace" font-size="12" fill="#6e7681">day-trader-desk ↗</text>
+</svg>

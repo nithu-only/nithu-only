@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="200" viewBox="0 0 560 200" role="img" aria-label="codelab-edu project card">
+  <defs>
+    <linearGradient id="c3bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1424"/><stop offset="1" stop-color="#0b111d"/>
+    </linearGradient>
+    <linearGradient id="c3line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3fb950"/><stop offset="1" stop-color="#58a6ff" stop-opacity="0.2"/>
+    </linearGradient>
+    <linearGradient id="c3icon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3fb950"/><stop offset="1" stop-color="#56d4dd"/>
+    </linearGradient>
+    <radialGradient id="c3glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#3fb950" stop-opacity="0.26"/><stop offset="1" stop-color="#3fb950" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="560" height="200" rx="18" fill="url(#c3bg)"/>
+  <rect x="0.75" y="0.75" width="558.5" height="198.5" rx="17.5" fill="none" stroke="#ffffff" stroke-opacity="0.09"/>
+  <rect width="560" height="3" rx="1.5" fill="url(#c3line)"/>
+  <circle cx="520" cy="30" r="140" fill="url(#c3glow)"/>
+
+  <g transform="translate(28,28)">
+    <rect width="52" height="52" rx="14" fill="url(#c3icon)" fill-opacity="0.16" stroke="url(#c3icon)" stroke-opacity="0.6"/>
+    <g stroke="#7ee787" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M22 18l-7 8 7 8M30 18l7 8-7 8"/>
+    </g>
+  </g>
+
+  <text x="96" y="48" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="23" font-weight="700" fill="#f0f6fc">codelab-edu</text>
+  <text x="96" y="69" font-family="'JetBrains Mono',Consolas,monospace" font-size="11.5" letter-spacing="1.5" fill="#3fb950">TYPESCRIPT · EDTECH</text>
+
+  <text x="28" y="118" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="15" fill="#9aa4b2">A browser IDE with guided lessons for C, C++,</text>
+  <text x="28" y="139" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="15" fill="#9aa4b2">Java, Python, JavaScript and SQL. Zero setup.</text>
+
+  <g font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="11" font-weight="600">
+    <rect x="28" y="158" width="74" height="24" rx="12" fill="#3fb950" fill-opacity="0.12" stroke="#3fb950" stroke-opacity="0.35"/>
+    <text x="65" y="174" text-anchor="middle" fill="#7ee787">6 languages</text>
+    <rect x="110" y="158" width="66" height="24" rx="12" fill="#58a6ff" fill-opacity="0.12" stroke="#58a6ff" stroke-opacity="0.3"/>
+    <text x="143" y="174" text-anchor="middle" fill="#79c0ff">In-browser</text>
+    <rect x="184" y="158" width="58" height="24" rx="12" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.12"/>
+    <text x="213" y="174" text-anchor="middle" fill="#8b949e">Lessons</text>
+  </g>
+  <text x="532" y="174" text-anchor="end" font-family="'JetBrains Mono',Consolas,monospace" font-size="12" fill="#6e7681">codelab-edu ↗</text>
+</svg>

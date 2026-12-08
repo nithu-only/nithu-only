@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="200" viewBox="0 0 560 200" role="img" aria-label="LabRegister project card">
+  <defs>
+    <linearGradient id="c2bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1424"/><stop offset="1" stop-color="#0b111d"/>
+    </linearGradient>
+    <linearGradient id="c2line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f2cc60"/><stop offset="1" stop-color="#58a6ff" stop-opacity="0.2"/>
+    </linearGradient>
+    <linearGradient id="c2icon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f2cc60"/><stop offset="1" stop-color="#ff9b50"/>
+    </linearGradient>
+    <radialGradient id="c2glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f2cc60" stop-opacity="0.28"/><stop offset="1" stop-color="#f2cc60" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="560" height="200" rx="18" fill="url(#c2bg)"/>
+  <rect x="0.75" y="0.75" width="558.5" height="198.5" rx="17.5" fill="none" stroke="#ffffff" stroke-opacity="0.09"/>
+  <rect width="560" height="3" rx="1.5" fill="url(#c2line)"/>
+  <circle cx="520" cy="30" r="140" fill="url(#c2glow)"/>
+
+  <g transform="translate(28,28)">
+    <rect width="52" height="52" rx="14" fill="url(#c2icon)" fill-opacity="0.16" stroke="url(#c2icon)" stroke-opacity="0.6"/>
+    <g stroke="#f2cc60" stroke-width="2" fill="none" stroke-linecap="round">
+      <rect x="15" y="16" width="22" height="22" rx="4"/>
+      <path d="M20 24l3 3 6-6M20 32h8"/>
+    </g>
+  </g>
+
+  <text x="96" y="48" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="23" font-weight="700" fill="#f0f6fc">LabRegister</text>
+  <text x="96" y="69" font-family="'JetBrains Mono',Consolas,monospace" font-size="11.5" letter-spacing="1.5" fill="#f2cc60">JAVASCRIPT · OFFLINE-FIRST</text>
+
+  <text x="28" y="118" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="15" fill="#9aa4b2">Attendance system for university computer labs.</text>
+  <text x="28" y="139" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="15" fill="#9aa4b2">Keeps working when the internet doesn't.</text>
+
+  <g font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="11" font-weight="600">
+    <rect x="28" y="158" width="86" height="24" rx="12" fill="#f2cc60" fill-opacity="0.12" stroke="#f2cc60" stroke-opacity="0.35"/>
+    <text x="71" y="174" text-anchor="middle" fill="#f2cc60">Attendance</text>
+    <rect x="122" y="158" width="72" height="24" rx="12" fill="#3fb950" fill-opacity="0.12" stroke="#3fb950" stroke-opacity="0.3"/>
+    <text x="158" y="174" text-anchor="middle" fill="#7ee787">Offline</text>
+    <rect x="202" y="158" width="60" height="24" rx="12" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.12"/>
+    <text x="232" y="174" text-anchor="middle" fill="#8b949e">Web app</text>
+  </g>
+  <text x="532" y="174" text-anchor="end" font-family="'JetBrains Mono',Consolas,monospace" font-size="12" fill="#6e7681">LabRegister ↗</text>
+</svg>
