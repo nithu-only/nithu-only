@@ -27,7 +27,7 @@
   </g>
 
   <text x="96" y="48" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="23" font-weight="700" fill="#f0f6fc">LabRegister</text>
-  <text x="96" y="69" font-family="'JetBrains Mono',Consolas,monospace" font-size="11.5" letter-spacing="1.5" fill="#f2cc60">JAVASCRIPT · OFFLINE-FIRST</text>
+  <text x="96" y="69" font-family="'JetBrains Mono',Consolas,monospace" font-size="11.5" letter-spacing="1.5" fill="#f2cc60">EDTECH · OFFLINE-FIRST</text>
 
   <text x="28" y="118" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="15" fill="#9aa4b2">Attendance system for university computer labs.</text>
   <text x="28" y="139" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="15" fill="#9aa4b2">Keeps working when the internet doesn't.</text>

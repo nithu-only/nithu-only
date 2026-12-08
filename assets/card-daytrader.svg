@@ -27,7 +27,7 @@
   </g>
 
   <text x="96" y="48" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="23" font-weight="700" fill="#f0f6fc">day-trader-desk</text>
-  <text x="96" y="69" font-family="'JetBrains Mono',Consolas,monospace" font-size="11.5" letter-spacing="1.5" fill="#a371f7">PYTHON · QUANT RESEARCH</text>
+  <text x="96" y="69" font-family="'JetBrains Mono',Consolas,monospace" font-size="11.5" letter-spacing="1.5" fill="#a371f7">RESEARCH · RISK TOOLING</text>
 
   <text x="28" y="118" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="15" fill="#9aa4b2">Local research desk: scans, news, trade plans,</text>
   <text x="28" y="139" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="15" fill="#9aa4b2">Monte Carlo odds and position sizing.</text>

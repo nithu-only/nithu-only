@@ -42,8 +42,8 @@
     </g>
     <text x="200" y="152" text-anchor="middle" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="24" font-weight="700" fill="#f0f6fc">Teach</text>
     <text x="200" y="178" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="12" letter-spacing="3" fill="#58a6ff">TRAINER</text>
-    <text x="200" y="220" text-anchor="middle" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="16" fill="#9aa4b2">Programming, web &amp; core CS —</text>
-    <text x="200" y="244" text-anchor="middle" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="16" fill="#9aa4b2">explained the way it finally clicks.</text>
+    <text x="200" y="220" text-anchor="middle" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="16" fill="#9aa4b2">Programming, web &amp; DevOps foundations</text>
+    <text x="200" y="244" text-anchor="middle" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="16" fill="#9aa4b2">explained the way they finally click.</text>
   </g>
 
   <!-- BUILD -->
@@ -54,8 +54,8 @@
     </g>
     <text x="600" y="152" text-anchor="middle" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="24" font-weight="700" fill="#f0f6fc">Build</text>
     <text x="600" y="178" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="12" letter-spacing="3" fill="#a371f7">DEVELOPER</text>
-    <text x="600" y="220" text-anchor="middle" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="16" fill="#9aa4b2">Java + Spring Boot backends and</text>
-    <text x="600" y="244" text-anchor="middle" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="16" fill="#9aa4b2">tools that work inside classrooms.</text>
+    <text x="600" y="220" text-anchor="middle" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="16" fill="#9aa4b2">Backends, APIs and classroom tools</text>
+    <text x="600" y="244" text-anchor="middle" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="16" fill="#9aa4b2">that ship and keep working.</text>
   </g>
 
   <!-- EXPLORE -->
@@ -65,11 +65,11 @@
       <circle cx="10" cy="10" r="8.5"/>
       <path d="M13.2 6.8l-2 4.4-4.4 2 2-4.4z"/>
     </g>
-    <text x="1000" y="152" text-anchor="middle" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="24" font-weight="700" fill="#f0f6fc">Explore</text>
-    <text x="1000" y="178" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="12" letter-spacing="3" fill="#3fb950">LEARNER</text>
-    <text x="1000" y="220" text-anchor="middle" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="16" fill="#9aa4b2">DevOps, AI-assisted development</text>
-    <text x="1000" y="244" text-anchor="middle" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="16" fill="#9aa4b2">and clean, boring architecture.</text>
+    <text x="1000" y="152" text-anchor="middle" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="24" font-weight="700" fill="#f0f6fc">Automate</text>
+    <text x="1000" y="178" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="12" letter-spacing="3" fill="#3fb950">DEVOPS</text>
+    <text x="1000" y="220" text-anchor="middle" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="16" fill="#9aa4b2">CI/CD, containers, cloud and</text>
+    <text x="1000" y="244" text-anchor="middle" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="16" fill="#9aa4b2">observability — fewer surprises.</text>
   </g>
 
-  <text x="600" y="292" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="11.5" letter-spacing="2.5" fill="#6e7681">OPEN TO COLLABORATION · JAVA · SPRING BOOT · WEB</text>
+  <text x="600" y="292" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="11.5" letter-spacing="2.5" fill="#6e7681">OPEN TO COLLABORATION · AUTOMATION · DEVOPS · WEB</text>
 </svg>

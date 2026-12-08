@@ -6,7 +6,7 @@
 -->
 
 <div align="center">
-  <img src="assets/hero.svg" width="100%" alt="Nithinkumar M — Technical Trainer and Java / Spring Boot Developer" />
+  <img src="assets/hero.svg" width="100%" alt="Nithinkumar M — Technical Trainer and DevOps-minded engineer" />
 </div>
 
 <p align="center">
@@ -26,13 +26,13 @@
 
 ## 👋 About me
 
-I teach programming for a living and build software for the fun of it. My work sits where **education meets engineering** — interactive tools that make hard ideas finally click.
+I teach programming for a living and build software for the fun of it. My work sits where **education meets engineering** — interactive tools that make hard ideas finally click, and the automation that keeps them running.
 
-- 🧑‍🏫 **Technical Trainer** — teaching computer programming and web development, one "aha!" moment at a time
-- ☕ **Java & Spring Boot developer** — clean backends, sensible architecture, code that reads like prose
+- 🧑‍🏫 **Technical Trainer** — teaching programming, web development and DevOps foundations, one "aha!" moment at a time
+- 🚀 **DevOps-minded engineer** — CI/CD, containers, cloud and automation; shipping software that keeps working
 - 🛠️ **Builder of education tools** — attendance systems, browser IDEs, and learning apps used in real classrooms
-- 🤝 **Open to collaboration** on Java, Spring Boot and web projects
-- 📚 **Lifelong learner** — currently going deeper into DevOps and AI-assisted development
+- 🤝 **Open to collaboration** on automation, developer tooling and web projects
+- 📚 **Lifelong learner** — always going deeper into the fundamentals and the systems around the code
 
 <p align="center">
   <i>"The best way to learn is to build something someone can actually use."</i>
@@ -43,16 +43,13 @@ I teach programming for a living and build software for the fun of it. My work s
 ## 🛠️ Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,html,css,js,ts,nodejs,mysql,git,github,docker,idea,vscode,linux&theme=dark&perline=14" alt="Java, Spring Boot, HTML, CSS, JavaScript, TypeScript, Node.js, MySQL, Git, GitHub, Docker, IntelliJ, VS Code, Linux" />
+  <img src="https://skillicons.dev/icons?i=java,spring,python,js,ts,nodejs,html,css,mysql,postgres,git,github,linux,bash,docker,kubernetes,jenkins,terraform,nginx,grafana&theme=dark&perline=10" alt="A broad technical toolkit spanning languages, backends, data, and DevOps" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
-  <img src="https://img.shields.io/badge/REST_APIs-58A6FF?style=flat-square&logo=fastapi&logoColor=white" alt="REST APIs" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <b>Automation &amp; delivery</b> — CI/CD · containers · orchestration · infrastructure as code · observability<br />
+  <b>Engineering</b> — backends · APIs · data · web interfaces<br />
+  <b>Teaching</b> — programming · web development · DevOps foundations
 </p>
 
 <br />
@@ -88,7 +85,7 @@ I teach programming for a living and build software for the fun of it. My work s
 ## 🎯 What drives me
 
 <div align="center">
-  <img src="assets/focus.svg" width="100%" alt="Teach, build, explore — trainer, developer, learner" />
+  <img src="assets/focus.svg" width="100%" alt="Teach, build, automate — trainer, engineer, DevOps" />
 </div>
 
 <br />
